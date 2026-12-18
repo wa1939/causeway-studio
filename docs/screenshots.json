@@ -1,0 +1,776 @@
+{
+  "browser": "Chromium (Playwright), local app",
+  "device_scale_factor": 1.25,
+  "screenshots": [
+    {
+      "file": "assets/tour-member-home.png",
+      "section": "Choose the next action",
+      "caption": "See the next task, work in progress and points",
+      "render": "development preview with fictional data",
+      "role": "member",
+      "language": "ar",
+      "viewport_css_px": [
+        1380,
+        940
+      ],
+      "image_px": [
+        1725,
+        2380
+      ],
+      "entry": "/member?as=member",
+      "route_shown": "/member",
+      "sha256": "8c38fc1741190f534d531ec68b9fb6145abf3556d2b150df3379d4d4c43d9a9a"
+    },
+    {
+      "file": "assets/tour-member-home-mobile.png",
+      "section": "Choose the next action",
+      "caption": "Check the same workspace on a phone",
+      "render": "development preview with fictional data",
+      "role": "member",
+      "language": "ar",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        3289
+      ],
+      "entry": "/member?as=member",
+      "route_shown": "/member",
+      "sha256": "d6125cf2c05e3ce0cd344d9ffe3f428334f41d6cf13652e34c0e60ff28a07dce"
+    },
+    {
+      "file": "assets/tour-welcome.png",
+      "section": "Choose the next action",
+      "caption": "Start the member orientation",
+      "render": "development preview with fictional data",
+      "role": "member",
+      "language": "ar",
+      "viewport_css_px": [
+        1280,
+        940
+      ],
+      "image_px": [
+        1600,
+        1175
+      ],
+      "entry": "/member/welcome?as=member",
+      "route_shown": "/member/welcome",
+      "sha256": "42fd2fb86f37eeb1a3387ee94b65e40e69d397c5f999378048217367466c81c8"
+    },
+    {
+      "file": "assets/tour-terms.png",
+      "section": "Choose the next action",
+      "caption": "Review the accepted terms",
+      "render": "development preview with fictional data",
+      "role": "member",
+      "language": "ar",
+      "viewport_css_px": [
+        1280,
+        940
+      ],
+      "image_px": [
+        1600,
+        1175
+      ],
+      "entry": "/member/terms?as=member",
+      "route_shown": "/member/terms",
+      "sha256": "88fc2959cac39b8136fcf95965450f30ba80edf52e478de905f1b1f7f9649c65"
+    },
+    {
+      "file": "assets/tour-profile.png",
+      "section": "Choose the next action",
+      "caption": "Edit the member profile and interests",
+      "render": "development preview with fictional data",
+      "role": "member",
+      "language": "ar",
+      "viewport_css_px": [
+        1280,
+        940
+      ],
+      "image_px": [
+        1600,
+        1175
+      ],
+      "entry": "/member/profile?as=member",
+      "route_shown": "/member/profile",
+      "sha256": "d045d664a6b38f05ad6ee0c9c2429aca6432c49fba38d6794f53598ba80a36a3"
+    },
+    {
+      "file": "assets/tour-tracks.png",
+      "section": "Select tracks",
+      "caption": "Compare participation tracks and select the ones that fit",
+      "render": "development preview with fictional data",
+      "role": "member",
+      "language": "ar",
+      "viewport_css_px": [
+        1350,
+        940
+      ],
+      "image_px": [
+        1688,
+        1230
+      ],
+      "entry": "/member/tracks?as=member",
+      "route_shown": "/member/tracks",
+      "sha256": "5407401b2eaa6ce035400c8f5c56ecdc75260d271b1ad2be9d3710d6f66a35f8"
+    },
+    {
+      "file": "assets/tour-plan.png",
+      "section": "Select tracks",
+      "caption": "Review saved plans and the optional generation controls — no model call",
+      "render": "development preview with fictional data",
+      "role": "member",
+      "language": "ar",
+      "viewport_css_px": [
+        1350,
+        940
+      ],
+      "image_px": [
+        1688,
+        1175
+      ],
+      "entry": "/member/development-plan?as=member",
+      "route_shown": "/member/development-plan",
+      "sha256": "08f25b2448201b497949ee00983638786dfc6341da22f2f6f37b167af3af0b46"
+    },
+    {
+      "file": "assets/tour-tasks.png",
+      "section": "Find work by stage",
+      "caption": "Filter tasks by stage and category",
+      "render": "development preview with fictional data",
+      "role": "member",
+      "language": "ar",
+      "viewport_css_px": [
+        1350,
+        940
+      ],
+      "image_px": [
+        1688,
+        1230
+      ],
+      "entry": "/member/tasks?as=member",
+      "route_shown": "/member/tasks",
+      "sha256": "ebd352951072f0b8d3c60e7e057fe31042526b66d463a9eacfe25a589ec58c50"
+    },
+    {
+      "file": "assets/tour-task-mobile.png",
+      "section": "Find work by stage",
+      "caption": "Read hours, deadlines and points on a phone",
+      "render": "development preview with fictional data",
+      "role": "member",
+      "language": "ar",
+      "viewport_css_px": [
+        360,
+        844
+      ],
+      "image_px": [
+        450,
+        1263
+      ],
+      "entry": "/member/tasks?as=member",
+      "route_shown": "/member/tasks",
+      "sha256": "3196c0fcb78936599dc77f64244ea282d3a99e1327631696600112c921da5fd0"
+    },
+    {
+      "file": "assets/tour-claim.png",
+      "section": "Find work by stage",
+      "caption": "Open the claim confirmation without reserving a task",
+      "render": "development preview with fictional data",
+      "role": "member",
+      "language": "ar",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/member/tasks?as=member",
+      "route_shown": "/member/tasks",
+      "sha256": "4b60dd155883269678634c70627199cb59305c0d6b81293eb302c8e723324dc2"
+    },
+    {
+      "file": "assets/tour-task-detail.png",
+      "section": "Find work by stage",
+      "caption": "Expand a task for the contact, dates and requirements",
+      "render": "development preview with fictional data",
+      "role": "member",
+      "language": "ar",
+      "viewport_css_px": [
+        1350,
+        940
+      ],
+      "image_px": [
+        1688,
+        1230
+      ],
+      "entry": "/member/tasks?as=member",
+      "route_shown": "/member/tasks",
+      "sha256": "9f4440de70cf619702df6a2a627e76a9fbd4f488b05c4d184c669f93bb253d22"
+    },
+    {
+      "file": "assets/tour-submit.png",
+      "section": "Find work by stage",
+      "caption": "Open the submission form without sending work",
+      "render": "development preview with fictional data",
+      "role": "member",
+      "language": "ar",
+      "viewport_css_px": [
+        1280,
+        940
+      ],
+      "image_px": [
+        1600,
+        1175
+      ],
+      "entry": "/member/tasks?as=member",
+      "route_shown": "/member/tasks",
+      "sha256": "addd0937b9502864648b4a2daf485d7e339d7767eed9b57d18bb435c20402189"
+    },
+    {
+      "file": "assets/tour-review-queue.png",
+      "section": "Make a review decision",
+      "caption": "Triage submissions in the task lead’s inbox",
+      "render": "development preview with fictional data",
+      "role": "task_lead",
+      "language": "ar",
+      "viewport_css_px": [
+        1350,
+        940
+      ],
+      "image_px": [
+        1688,
+        1175
+      ],
+      "entry": "/task-lead?as=task_lead",
+      "route_shown": "/task-lead",
+      "sha256": "d4aaa543d20f61ea9b739791649bc18d42f9009546557bd5ddd09cf229ce9134"
+    },
+    {
+      "file": "assets/tour-review.png",
+      "section": "Make a review decision",
+      "caption": "Open a submission for review without recording a decision",
+      "render": "development preview with fictional data",
+      "role": "task_lead",
+      "language": "ar",
+      "viewport_css_px": [
+        1350,
+        940
+      ],
+      "image_px": [
+        1688,
+        1175
+      ],
+      "entry": "/task-lead?as=task_lead",
+      "route_shown": "/task-lead",
+      "sha256": "c3d9fb3e70eaf6599db3b5c9246afea0478b4dbf6b48cf95ee756fea1bfd6cde",
+      "interaction": "Open the first pending submission. Do not approve or return it."
+    },
+    {
+      "file": "assets/tour-lead-tasks.png",
+      "section": "Make a review decision",
+      "caption": "Inspect published tasks and their state",
+      "render": "development preview with fictional data",
+      "role": "task_lead",
+      "language": "ar",
+      "viewport_css_px": [
+        1350,
+        940
+      ],
+      "image_px": [
+        1688,
+        1175
+      ],
+      "entry": "/task-lead/tasks?as=task_lead",
+      "route_shown": "/task-lead/tasks",
+      "sha256": "81977a2c83ffa2c4ebdfd85963d9f840a02926acfc3ce8658136873b8ac5e5cd"
+    },
+    {
+      "file": "assets/tour-history.png",
+      "section": "Make a review decision",
+      "caption": "Open the evaluation history",
+      "render": "development preview with fictional data",
+      "role": "task_lead",
+      "language": "ar",
+      "viewport_css_px": [
+        1320,
+        940
+      ],
+      "image_px": [
+        1650,
+        1175
+      ],
+      "entry": "/task-lead/history?as=task_lead",
+      "route_shown": "/task-lead/history",
+      "sha256": "fa13aa0c08cfe2581e8f3bc90101880c3c665ad4ba270de8f560d55601bb57a5"
+    },
+    {
+      "file": "assets/tour-points.png",
+      "section": "Participation and records",
+      "caption": "Check the points ledger",
+      "render": "development preview with fictional data",
+      "role": "member",
+      "language": "ar",
+      "viewport_css_px": [
+        1280,
+        940
+      ],
+      "image_px": [
+        1600,
+        1175
+      ],
+      "entry": "/member/points?as=member",
+      "route_shown": "/member/points",
+      "sha256": "279b73fb47dd2ee2a6cc8f78cb582e95469e42ff39be9718bdf9574c9bee0442"
+    },
+    {
+      "file": "assets/tour-learning.png",
+      "section": "Participation and records",
+      "caption": "Review learning activities and certificates",
+      "render": "development preview with fictional data",
+      "role": "member",
+      "language": "ar",
+      "viewport_css_px": [
+        1280,
+        940
+      ],
+      "image_px": [
+        1600,
+        1175
+      ],
+      "entry": "/member/learning?as=member",
+      "route_shown": "/member/learning",
+      "sha256": "e80bf4a91664a96cf2e9983b22f2e63284ab769d00ade888ee62b1b2b5855204"
+    },
+    {
+      "file": "assets/tour-checkins.png",
+      "section": "Participation and records",
+      "caption": "Record a check-in and supporting evidence",
+      "render": "development preview with fictional data",
+      "role": "member",
+      "language": "ar",
+      "viewport_css_px": [
+        1280,
+        940
+      ],
+      "image_px": [
+        1600,
+        1175
+      ],
+      "entry": "/member/checkins?as=member",
+      "route_shown": "/member/checkins",
+      "sha256": "99df9435713abc9cb6956372c01e5368f117630983c691fbcc1c76deb14f5704"
+    },
+    {
+      "file": "assets/tour-sessions.png",
+      "section": "Participation and records",
+      "caption": "Find the external practice-session booking link",
+      "render": "development preview with fictional data",
+      "role": "member",
+      "language": "ar",
+      "viewport_css_px": [
+        1280,
+        940
+      ],
+      "image_px": [
+        1600,
+        1175
+      ],
+      "entry": "/member/sessions?as=member",
+      "route_shown": "/member/sessions",
+      "sha256": "72c26433078f62b40c6b1262e3ce3c3dd4dab3c83834f4ad2465ac99028f6a1e"
+    },
+    {
+      "file": "assets/tour-documents.png",
+      "section": "Participation and records",
+      "caption": "Return to files and submissions",
+      "render": "development preview with fictional data",
+      "role": "member",
+      "language": "ar",
+      "viewport_css_px": [
+        1280,
+        940
+      ],
+      "image_px": [
+        1600,
+        1175
+      ],
+      "entry": "/member/documents?as=member",
+      "route_shown": "/member/documents",
+      "sha256": "deee73beab7f8cfe5506528e36db66a0ca53403a76972b1149529d7a14bf3aca"
+    },
+    {
+      "file": "assets/tour-coordinator.png",
+      "section": "Follow one group",
+      "caption": "Read group progress and identify members who need follow-up",
+      "render": "development preview with fictional data",
+      "role": "coordinator",
+      "language": "ar",
+      "viewport_css_px": [
+        1320,
+        940
+      ],
+      "image_px": [
+        1650,
+        1175
+      ],
+      "entry": "/coordinator?as=coordinator",
+      "route_shown": "/coordinator",
+      "sha256": "4bac5d7d3faa78e11044e9d9e6f84b881ef2eb2e1ad2939274b72a0741123f6e"
+    },
+    {
+      "file": "assets/tour-admin.png",
+      "section": "View studio activity",
+      "caption": "See studio activity and jump to outstanding work",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "ar",
+      "viewport_css_px": [
+        1400,
+        940
+      ],
+      "image_px": [
+        1750,
+        1724
+      ],
+      "entry": "/admin?as=admin",
+      "route_shown": "/admin",
+      "sha256": "27af65fb4acc30e132c78896ecdf432dcc5dc45acfe57cad5c19a374821fdde3"
+    },
+    {
+      "file": "assets/tour-admin-members.png",
+      "section": "View studio activity",
+      "caption": "Filter the roster and locate member files",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "ar",
+      "viewport_css_px": [
+        1400,
+        940
+      ],
+      "image_px": [
+        1750,
+        1175
+      ],
+      "entry": "/admin/members?as=admin",
+      "route_shown": "/admin/members",
+      "sha256": "a158acda3cb389a1d7b550dfb9bef4c019622b97711a0f60a9bbd2bc8b67f3f1"
+    },
+    {
+      "file": "assets/tour-admin-tasks.png",
+      "section": "View studio activity",
+      "caption": "Inspect tasks across the workspace",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "ar",
+      "viewport_css_px": [
+        1400,
+        940
+      ],
+      "image_px": [
+        1750,
+        1175
+      ],
+      "entry": "/admin/tasks?as=admin",
+      "route_shown": "/admin/tasks",
+      "sha256": "11f25806ab874a25464122ecf88ed214c30d19ef91b7428276bdf2377f4b54c6"
+    },
+    {
+      "file": "assets/tour-admin-analytics.png",
+      "section": "View studio activity",
+      "caption": "Compare participation and activity across groups",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "ar",
+      "viewport_css_px": [
+        1400,
+        940
+      ],
+      "image_px": [
+        1750,
+        1849
+      ],
+      "entry": "/admin/analytics?as=admin",
+      "route_shown": "/admin/analytics",
+      "sha256": "7721c337e2b14f210c4bf6954353ac3aade2bb729837ba0a733b5ad118278377"
+    },
+    {
+      "file": "assets/tour-admin-gamification.png",
+      "section": "View studio activity",
+      "caption": "Review points and achievement settings",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "ar",
+      "viewport_css_px": [
+        1400,
+        940
+      ],
+      "image_px": [
+        1750,
+        1175
+      ],
+      "entry": "/admin/gamification?as=admin",
+      "route_shown": "/admin/gamification",
+      "sha256": "9b039696c7ad5b3f1aadc8c0014f78c8381e9f2380c41747da5cfc48c5e94dc3"
+    },
+    {
+      "file": "assets/tour-admin-costs.png",
+      "section": "View studio activity",
+      "caption": "Inspect commitments and spending",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "ar",
+      "viewport_css_px": [
+        1400,
+        940
+      ],
+      "image_px": [
+        1750,
+        1175
+      ],
+      "entry": "/admin/costs?as=admin",
+      "route_shown": "/admin/costs",
+      "sha256": "e95b67c8ca3a382fd2d43a9eaee1d4a1d13df862fc4b5a5c9866ba73cd77f464"
+    },
+    {
+      "file": "assets/tour-admin-settings.png",
+      "section": "View studio activity",
+      "caption": "Review workspace settings",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "ar",
+      "viewport_css_px": [
+        1400,
+        940
+      ],
+      "image_px": [
+        1750,
+        1175
+      ],
+      "entry": "/admin/settings?as=admin",
+      "route_shown": "/admin/settings",
+      "sha256": "38cdb8f679a55a4bec7aa049ca72b7e4e98860de27f3b904a84f8af5418be21d"
+    },
+    {
+      "file": "assets/tour-admin-users.png",
+      "section": "View studio activity",
+      "caption": "Find role controls and invitation options",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "ar",
+      "viewport_css_px": [
+        1400,
+        940
+      ],
+      "image_px": [
+        1750,
+        1175
+      ],
+      "entry": "/admin/users?as=admin",
+      "route_shown": "/admin/users",
+      "sha256": "5b90dee32bc4ef5688712898dee2fc3fd6b5a09e0cb9a8a4e2ea3ee3e999948c"
+    },
+    {
+      "file": "assets/tour-admin-import.png",
+      "section": "Import a roster",
+      "caption": "Choose a spreadsheet or add a member",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "ar",
+      "viewport_css_px": [
+        1400,
+        940
+      ],
+      "image_px": [
+        1750,
+        1175
+      ],
+      "entry": "/admin/import?as=admin",
+      "route_shown": "/admin/import",
+      "sha256": "6ab864ab8ba96f0c01115ad6f17d7fff381f244ba845ccc88f721aff0f2cbb8e"
+    },
+    {
+      "file": "assets/tour-import.png",
+      "section": "Import a roster",
+      "caption": "Open the import dialog, before selecting a file",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "ar",
+      "viewport_css_px": [
+        1260,
+        940
+      ],
+      "image_px": [
+        1575,
+        1175
+      ],
+      "entry": "/admin/import?as=admin",
+      "route_shown": "/admin/import",
+      "sha256": "e72cff9f583d539352713a9aecba865a9f3c3499ed75367370e40d3e5c3c58a3"
+    },
+    {
+      "file": "assets/production-login.png",
+      "section": "Mobile sign-in",
+      "caption": "Open ordinary sign-in from a production build",
+      "render": "production build, signed out",
+      "role": "signed out",
+      "language": "ar",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/login",
+      "route_shown": "/login",
+      "sha256": "818296d182ffb5485e012f9d25072639f750447807ba5e807ddf4597b179d156"
+    },
+    {
+      "file": "assets/login-sso-mobile.png",
+      "section": "Mobile sign-in",
+      "caption": "Compare sign-in with a sample SSO provider on a phone",
+      "render": "development preview with fictional data",
+      "role": "signed out",
+      "language": "ar",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/login?as=none",
+      "route_shown": "/login",
+      "sha256": "a7b5888f5a8d5dca6a76841ba55e88c3b9d834d3cee4344c2c90b5d11c6bfdf2"
+    },
+    {
+      "file": "assets/login-sso.png",
+      "section": "Mobile sign-in",
+      "caption": "See the configured sign-in button on desktop",
+      "render": "development preview with fictional data",
+      "role": "signed out",
+      "language": "ar",
+      "viewport_css_px": [
+        1440,
+        940
+      ],
+      "image_px": [
+        1800,
+        1175
+      ],
+      "entry": "/login?as=none",
+      "route_shown": "/login",
+      "sha256": "1b1100c848b21354d7a0f9601d15f558bf9790d37cbdd42bac99dd2e4c40fdcf"
+    },
+    {
+      "file": "assets/sso-mixed-ar-390.png",
+      "section": "Sign-in configurations",
+      "caption": "Microsoft Entra ID next to email sign-in",
+      "render": "production build, signed out",
+      "role": "signed out",
+      "language": "ar",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/login",
+      "route_shown": "/login",
+      "configuration": {
+        "VITE_SSO_PROVIDER": "azure",
+        "VITE_SSO_LABEL": "الدخول بحساب Microsoft",
+        "VITE_SSO_SCOPES": "openid email profile",
+        "VITE_SSO_ONLY": "false"
+      },
+      "interaction": "Open the sign-in page. No provider request was sent.",
+      "sha256": "3f79b4fdb91eb52e69ada34546d6c5660234ef0db29aa62406b964eb58522c87"
+    },
+    {
+      "file": "assets/sso-only-ar-390.png",
+      "section": "Sign-in configurations",
+      "caption": "Studio SAML as the only sign-in button",
+      "render": "production build, signed out",
+      "role": "signed out",
+      "language": "ar",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/login",
+      "route_shown": "/login",
+      "configuration": {
+        "VITE_SSO_PROVIDER": "saml",
+        "VITE_SSO_DOMAIN": "studio.example.org",
+        "VITE_SSO_LABEL": "الدخول الموحّد للاستوديو",
+        "VITE_SSO_ONLY": "true"
+      },
+      "interaction": "Open the sign-in page. No provider request was sent.",
+      "sha256": "7770c1816c4c47a2bd66c2d9b85c7a795c06e7cc3fa30dbcfcf1f7538e6029a1"
+    },
+    {
+      "file": "assets/sso-mixed-ar-360.png",
+      "section": "Sign-in configurations",
+      "caption": "Microsoft Entra ID next to email sign-in · narrow layout",
+      "render": "production build, signed out",
+      "role": "signed out",
+      "language": "ar",
+      "viewport_css_px": [
+        360,
+        844
+      ],
+      "image_px": [
+        450,
+        1055
+      ],
+      "entry": "/login",
+      "route_shown": "/login",
+      "configuration": {
+        "VITE_SSO_PROVIDER": "azure",
+        "VITE_SSO_LABEL": "الدخول بحساب Microsoft",
+        "VITE_SSO_SCOPES": "openid email profile",
+        "VITE_SSO_ONLY": "false"
+      },
+      "interaction": "Open the sign-in page. No provider request was sent.",
+      "sha256": "96c913d10c75f8f325c967b8ff6fee2c97431e63250264862c0e8715e8d1216a"
+    },
+    {
+      "file": "assets/sso-only-ar-360.png",
+      "section": "Sign-in configurations",
+      "caption": "Studio SAML as the only sign-in button · narrow layout",
+      "render": "production build, signed out",
+      "role": "signed out",
+      "language": "ar",
+      "viewport_css_px": [
+        360,
+        844
+      ],
+      "image_px": [
+        450,
+        1055
+      ],
+      "entry": "/login",
+      "route_shown": "/login",
+      "configuration": {
+        "VITE_SSO_PROVIDER": "saml",
+        "VITE_SSO_DOMAIN": "studio.example.org",
+        "VITE_SSO_LABEL": "الدخول الموحّد للاستوديو",
+        "VITE_SSO_ONLY": "true"
+      },
+      "interaction": "Open the sign-in page. No provider request was sent.",
+      "sha256": "d136efedcd8dd90831b6cefa365cea29e0b8a6d042491340d24be54bef4ae098"
+    }
+  ]
+}

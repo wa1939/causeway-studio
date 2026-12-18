@@ -1,0 +1,62 @@
+name: Bug report
+description: Something doesn't work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time. Please fill in what you can.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Also what you expected to happen.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Member portal
+        - Admin portal
+        - TaskLead portal
+        - Authentication / SSO
+        - Import / export
+        - Edge functions / email
+        - Database / migrations
+        - Docs
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Sign in as …
+        2. Go to …
+        3. Click …
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Role you were signed in as
+      placeholder: admin / coordinator / task_lead / member
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console / function logs
+      render: shell
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: Browser, OS, hosted Supabase or local, SSO provider if any
+  - type: checkboxes
+    id: pii
+    attributes:
+      label: Privacy
+      options:
+        - label: I have not included personal data, tokens or secrets in this report.
+          required: true

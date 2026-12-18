@@ -1,0 +1,29 @@
+/* Fixture-only caption so every capture is self-describing. Never part of the production bundle. */
+#fixture-ribbon {
+  position: fixed;
+  left: 12px;
+  bottom: 12px;
+  z-index: 9999;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 12px;
+  border-radius: 9999px;
+  background: #0c2340;
+  color: #fff;
+  font-size: 11px;
+  line-height: 1.2;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+  direction: rtl;
+  pointer-events: none;
+}
+#fixture-ribbon .en {
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  opacity: 0.75;
+}
+body { padding-bottom: 44px; }
+@media (max-width: 640px) {
+  #fixture-ribbon { left: 8px; bottom: 8px; padding: 4px 10px; font-size: 10px; gap: 6px; }
+  #fixture-ribbon .en { display: none; }
+}

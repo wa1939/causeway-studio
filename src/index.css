@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Causeway studio palette — warm white canvas, plum ink, rich purple, cool lavender, apricot details. */
+@layer base {
+  :root {
+    --background: 40 56% 96%;
+    --foreground: 297 31% 15%;
+    --card: 40 100% 98%;
+    --card-foreground: 297 31% 15%;
+    --popover: 40 100% 98%;
+    --popover-foreground: 297 31% 15%;
+    --primary: 261 53% 44%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 261 70% 91%;
+    --secondary-foreground: 261 53% 30%;
+    --muted: 40 30% 91%;
+    --muted-foreground: 286 12% 42%;
+    --accent: 25 85% 73%;
+    --accent-foreground: 20 60% 18%;
+    --success: 152 60% 32%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 46%;
+    --warning-foreground: 0 0% 100%;
+    --destructive: 4 62% 46%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 36 30% 83%;
+    --input: 36 30% 80%;
+    --ring: 261 53% 44%;
+    --radius: 2px;
+    --sidebar-background: 40 56% 96%;
+    --sidebar-foreground: 297 31% 15%;
+    --sidebar-primary: 261 53% 44%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 261 70% 91%;
+    --sidebar-accent-foreground: 261 53% 30%;
+    --sidebar-border: 36 30% 83%;
+    --sidebar-ring: 261 53% 44%;
+    --canvas: 40 56% 96%;
+    --paper: 40 100% 98%;
+    --ink: 297 31% 15%;
+    --ink-soft: 286 12% 42%;
+    --grape: 261 53% 44%;
+    --grape-deep: 261 55% 34%;
+    --lavender: 261 70% 91%;
+    --lavender-strong: 261 45% 78%;
+    --apricot: 25 85% 73%;
+    --apricot-soft: 27 90% 90%;
+  }
+  * { @apply border-border; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply bg-canvas text-ink antialiased; font-feature-settings: "ss01"; }
+  h1, h2, h3 { text-wrap: balance; }
+  ::selection { background: hsl(var(--lavender-strong)); color: hsl(var(--ink)); }
+}
+
+@layer components {
+  .display { @apply text-ink font-bold; font-size: clamp(1.75rem, 1.2rem + 2.2vw, 2.75rem); line-height: 1.15; letter-spacing: -0.01em; }
+  .lede { @apply text-ink-soft; font-size: clamp(1rem, 0.95rem + 0.3vw, 1.125rem); line-height: 1.7; max-width: 56ch; }
+  .kicker { @apply inline-flex items-center gap-2 text-[12px] font-medium text-ink-soft; }
+  .kicker::before { content: ""; width: 6px; height: 6px; background: hsl(var(--grape)); display: inline-block; flex: none; }
+  .kicker-apricot::before { background: hsl(var(--apricot)); }
+  .rule { @apply border-t border-border; }
+  .rule-ink { @apply border-t border-ink/70; }
+  .sheet { @apply bg-paper border border-border relative; box-shadow: -5px 5px 0 0 hsl(var(--lavender)); }
+  .sheet-apricot { box-shadow: -5px 5px 0 0 hsl(var(--apricot)); }
+  .sheet-flat { @apply bg-paper border border-border; }
+  .num { font-variant-numeric: tabular-nums; }
+  .index-link { @apply flex items-center justify-between gap-2 py-2 text-[15px] text-ink-soft border-b border-border/70 transition-colors hover:text-ink; }
+  .index-link[data-active="true"] { @apply text-grape font-semibold; }
+  .index-link[data-active="true"]::after { content: ""; width: 18px; height: 2px; background: hsl(var(--grape)); }
+  .register-row { @apply grid items-center gap-3 py-4 border-b border-border/80 transition-colors hover:bg-paper; }
+  .field { @apply w-full bg-paper border border-border px-3 py-2.5 text-[15px] text-ink placeholder:text-ink-soft/70 focus:outline-none focus:border-grape focus:ring-2 focus:ring-lavender-strong; }
+  .btn-grape { @apply inline-flex items-center justify-center gap-2 bg-grape text-white px-5 py-2.5 text-[15px] font-semibold border border-grape-deep hover:bg-grape-deep disabled:opacity-50 transition-colors; }
+  .btn-ink { @apply inline-flex items-center justify-center gap-2 bg-ink text-canvas px-5 py-2.5 text-[15px] font-semibold hover:bg-grape disabled:opacity-50 transition-colors; }
+  .btn-line { @apply inline-flex items-center justify-center gap-2 bg-transparent text-ink px-4 py-2 text-[14px] font-medium border border-ink/60 hover:bg-paper hover:border-ink disabled:opacity-50 transition-colors; }
+  .btn-apricot { @apply inline-flex items-center justify-center gap-2 bg-apricot text-accent-foreground px-5 py-2.5 text-[15px] font-semibold border border-apricot/60 hover:bg-apricot-soft disabled:opacity-50 transition-colors; }
+  .chip { @apply inline-flex items-center gap-1.5 px-2.5 py-1 text-[12px] font-medium border border-border bg-paper text-ink-soft; }
+  .chip[data-on="true"] { @apply bg-ink text-canvas border-ink; }
+  .chip-grape { @apply inline-flex items-center px-2.5 py-1 text-[12px] font-semibold bg-lavender text-grape-deep border border-lavender-strong; }
+  .chip-apricot { @apply inline-flex items-center px-2.5 py-1 text-[12px] font-semibold bg-apricot-soft text-accent-foreground border border-apricot; }
+  .status { @apply inline-flex items-center gap-1.5 text-[12px] font-semibold; }
+  .status::before { content: ""; width: 8px; height: 8px; background: currentColor; display: inline-block; }
+  .status-available { @apply text-grape; } .status-claimed { @apply text-accent-foreground; } .status-in_progress { @apply text-ink; }
+  .status-submitted { @apply text-warning; } .status-approved { @apply text-success; } .status-rejected, .status-cancelled { @apply text-destructive; }
+  .tray-item { @apply flex items-start justify-between gap-3 py-3 border-b border-border/80 last:border-0; }
+  .tray-label { @apply text-[11px] font-medium text-ink-soft; }
+  .sheets-mark { display: inline-grid; place-items: center; }
+}
+
+/* Legacy shadcn surfaces inherit the studio palette automatically; keep them quiet. */
+.shadow-sm, .shadow-md, .shadow-lg, .shadow-xl { --tw-shadow: none !important; box-shadow: none !important; }
+.bg-gradient-to-bl, .bg-gradient-to-br, .bg-gradient-to-r { background-image: none !important; }

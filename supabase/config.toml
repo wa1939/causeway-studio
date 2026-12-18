@@ -1,0 +1,37 @@
+project_id = "your-project-ref"
+
+[functions.send-invite]
+verify_jwt = false
+
+[functions.generate-development-plan]
+verify_jwt = false
+
+[functions.get-users-with-emails]
+verify_jwt = false
+
+[functions.get-my-coordinator]
+verify_jwt = false
+
+[functions.reset-password]
+verify_jwt = false
+
+[functions.assign-task-lead-role]
+verify_jwt = false
+
+[functions.get-task-users-info]
+verify_jwt = false
+
+[functions.download-all-attachments]
+verify_jwt = false
+
+[functions.create-admin-user]
+verify_jwt = false
+
+[functions.task-status-notification]
+verify_jwt = false
+
+[functions.status-change-notification]
+verify_jwt = false
+
+[functions.bulk-delete-members]
+verify_jwt = true
